@@ -1,0 +1,21 @@
+{
+  "label": "samping",
+  "video": "FIX INI_213718_fixed.avi",
+  "t0": 22.0,
+  "t1": 23.7,
+  "frames_processed": 26,
+  "f_px": 508.6153757158712,
+  "baseline_mm": 106.58434000063332,
+  "person_height_cm": 164.72124960042163,
+  "person_height_std_cm": 0.30304687677994757,
+  "person_frames": 26,
+  "person_distance_cm": 246.4110595703125,
+  "person_distance_std_cm": 0.40090558187704595,
+  "object_width_cm": 13.966746773579903,
+  "object_width_std_cm": 0.19037773433062122,
+  "object_height_cm": 11.996464613993265,
+  "object_height_std_cm": 1.3960540594514506,
+  "object_distance_cm": 226.4665771484375,
+  "object_distance_std_cm": 0.7031902339458213,
+  "object_frames": 26
+}

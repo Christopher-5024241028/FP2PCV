@@ -1,0 +1,10 @@
+{
+  "minDisparity": 0,
+  "numDisparities": 80,
+  "blockSize": 7,
+  "uniquenessRatio": 10,
+  "speckleWindowSize": 100,
+  "speckleRange": 2,
+  "disp12MaxDiff": 1,
+  "preFilterCap": 31
+}

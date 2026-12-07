@@ -23,7 +23,7 @@ CAM_INDEX_RIGHT = 2    # untuk mode "dual"
 FRAME_WIDTH = 640
 FRAME_HEIGHT = 480
 
-SWAP_LR = False        # ubah ke True jika ternyata gambar kiri/kanan tertukar
+SWAP_LR = True  # ubah ke True jika ternyata gambar kiri/kanan tertukar
 USE_DSHOW = True       # backend DirectShow (Windows) -> lebih stabil untuk set resolusi
 USE_MJPG = True        # minta format MJPG (agar resolusi tinggi tetap fps normal)
 
@@ -36,7 +36,7 @@ SQUARE_SIZE_MM = 25.0      # UKUR sisi 1 kotak hasil cetak dengan penggaris (mm)
 # ---------------------------------------------------------------------
 # 3. PEMROSESAN
 # ---------------------------------------------------------------------
-RECTIFY_ALPHA = 0          # 0 = buang area hitam hasil rectify, 1 = pertahankan semua piksel
+RECTIFY_ALPHA = -1       # 0 = buang area hitam hasil rectify, 1 = pertahankan semua piksel
 PROCESS_SCALE = 1.0        # 1.0 = resolusi penuh (paling akurat); 0.5 = lebih cepat jika video berat
 
 # Segmentasi orang (background subtraction MOG2)
@@ -53,11 +53,11 @@ DEFAULT_HSV_UPPER = [85, 255, 255]
 # 4. GROUND TRUTH  (UKURAN ASLI hasil ukur manual, dalam cm)
 # ---------------------------------------------------------------------
 GROUND_TRUTH = {
-    "tinggi_badan_cm": 170.0,
-    "jarak_orang_cm": 200.0,     # jarak lensa kamera ke bagian depan badan (tegak lurus)
-    "objek_panjang_cm": 30.0,    # sisi horizontal saat objek menghadap depan
-    "objek_tinggi_cm": 20.0,     # sisi vertikal
-    "objek_lebar_cm": 12.0,      # sisi yang terlihat setelah objek diputar 90 derajat
+    "tinggi_badan_cm": 177.0,
+    "jarak_orang_cm": 207.0,     # jarak lensa kamera ke bagian depan badan (tegak lurus)
+    "objek_panjang_cm": 16.0,    # sisi horizontal saat objek menghadap depan
+    "objek_tinggi_cm": 23.5,     # sisi vertikal
+    "objek_lebar_cm": 13.0,      # sisi yang terlihat setelah objek diputar 90 derajat
 }
 
 # Pasangan yang dibandingkan di 09_evaluate.py:
@@ -87,15 +87,9 @@ HSV_FILE = os.path.join(DATA_DIR, "hsv_range.json")
 # ---------------------------------------------------------------------
 # 6. PENGATURAN DEMO SATU PERINTAH (untuk `python main.py --demo`)
 # ---------------------------------------------------------------------
-# Kosongkan "" untuk otomatis memakai video terbaru di folder videos/
-DEMO_VIDEO = ""
-# Isi HANYA jika posisi objek diputar 90 derajat direkam di file video terpisah
+DEMO_VIDEO = "videos/FIX INI_213718_fixed.avi"
 DEMO_VIDEO_SAMPING = ""
-# Rentang detik (awal, akhir) di dalam DEMO_VIDEO. Isi setelah cek ringkasan per detik.
-# Contoh: DEMO_DEPAN_TIME = (5, 10)  dan  DEMO_SAMPING_TIME = (12, 17)
-# Biarkan (None, None) jika belum ditentukan (akan mengukur seluruh video).
-DEMO_DEPAN_TIME = (None, None)
-DEMO_SAMPING_TIME = (None, None)
-DEMO_BG_FRAMES = 30        # jumlah frame awal area kosong untuk background
-DEMO_STEP = 2              # proses tiap n frame (makin besar makin cepat saat demo)
-
+DEMO_DEPAN_TIME = (14.5, 16.8)
+DEMO_SAMPING_TIME = (22.0, 23.7)
+DEMO_BG_FRAMES = 30
+DEMO_STEP = 2   

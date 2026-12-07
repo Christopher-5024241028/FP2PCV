@@ -1,24 +1,55 @@
-=== HASIL KALIBRASI STEREO (IMPOR YAML) ===
-Sumber file                  : data/stereo_calibration.yml
-Satuan T awal                : meter (auto -> konversi x1000 ke mm)
+=== HASIL KALIBRASI STEREO ===
+Jumlah pasangan foto dipakai : 25
 Resolusi tiap kamera         : 640 x 480
-Baseline |T|                 : 105.40 mm (10.54 cm)
-Focal length setelah rectify : 594.42 px
-Principal point rectify      : (565.89, 236.92)
+Chessboard                   : (9, 6) inner corner, kotak 25.0 mm
 
-K kiri:
-[[420.6417   0.     298.7653]
- [  0.     424.9456 251.5512]
- [  0.       0.       1.    ]]
-Distorsi kiri : [ 0.017   0.0894 -0.0025 -0.0146 -0.096 ]
-K kanan:
-[[446.1334   0.     292.9005]
- [  0.     449.3859 228.3919]
- [  0.       0.       1.    ]]
-Distorsi kanan: [ 0.0415 -0.0883 -0.0118 -0.0153  0.2461]
+RMS reprojection error kiri  : 0.2226 px
+RMS reprojection error kanan : 0.2365 px
+RMS stereo calibration       : 0.3230 px
 
-R:
-[[ 0.9989  0.0432 -0.0189]
- [-0.0422  0.9977  0.0528]
- [ 0.0211 -0.0519  0.9984]]
-T (mm): [-98.0198   3.0212  38.64  ]
+K kiri (camera matrix):
+[[511.3535   0.     312.8648]
+ [  0.     510.0464 235.846 ]
+ [  0.       0.       1.    ]]
+Distorsi kiri  (k1 k2 p1 p2 k3): [ 0.0504  0.1146 -0.0006 -0.0062 -0.3494]
+K kanan (camera matrix):
+[[508.3403   0.     313.9647]
+ [  0.     507.1844 234.9307]
+ [  0.       0.       1.    ]]
+Distorsi kanan (k1 k2 p1 p2 k3): [ 0.0439  0.1768 -0.001  -0.0049 -0.4953]
+
+R (rotasi kamera kanan relatif kiri):
+[[ 0.9894  0.0045  0.1453]
+ [ 0.002   0.999  -0.0444]
+ [-0.1454  0.0443  0.9884]]
+T (translasi, mm): [-106.0132   -1.2263   10.9504]
+Baseline |T|                 : 106.58 mm
+Focal length setelah rectify : 508.62 px
+FOV horizontal / vertikal    : 64.1 / 50.4 derajat
+
+Error per foto (kiri / kanan, px):
+  left_000.png         0.226 / 0.213
+  left_001.png         0.231 / 0.252
+  left_002.png         0.214 / 0.257
+  left_003.png         0.284 / 0.311
+  left_004.png         0.132 / 0.141
+  left_005.png         0.200 / 0.237
+  left_006.png         0.192 / 0.210
+  left_007.png         0.173 / 0.208
+  left_008.png         0.209 / 0.242
+  left_009.png         0.281 / 0.290
+  left_010.png         0.274 / 0.262
+  left_011.png         0.222 / 0.246
+  left_012.png         0.186 / 0.244
+  left_013.png         0.313 / 0.350
+  left_014.png         0.257 / 0.220
+  left_015.png         0.241 / 0.237
+  left_016.png         0.305 / 0.288
+  left_017.png         0.218 / 0.258
+  left_018.png         0.193 / 0.221
+  left_019.png         0.189 / 0.217
+  left_020.png         0.222 / 0.239
+  left_021.png         0.188 / 0.145
+  left_022.png         0.110 / 0.103
+  left_023.png         0.156 / 0.155
+  left_024.png         0.215 / 0.216
