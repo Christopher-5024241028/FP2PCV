@@ -1,7 +1,7 @@
 # Proyek 2 — Pengukuran Subjek dan Objek Menggunakan Stereo Camera
 
 **Mata Kuliah:** Pengolahan Citra dan Video (Proyek 2 & EAS)  
-**Nama:** Christopher _[lengkapi nama belakang]_  
+**Nama:** Christopher  Joenathan Hindarto
 **NRP:** `5024241028`  
 **Bentuk Pengerjaan:** Individu  
 
