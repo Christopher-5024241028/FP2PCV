@@ -1,0 +1,24 @@
+=== HASIL KALIBRASI STEREO (IMPOR YAML) ===
+Sumber file                  : data/stereo_calibration.yml
+Satuan T awal                : meter (auto -> konversi x1000 ke mm)
+Resolusi tiap kamera         : 640 x 480
+Baseline |T|                 : 105.40 mm (10.54 cm)
+Focal length setelah rectify : 594.42 px
+Principal point rectify      : (565.89, 236.92)
+
+K kiri:
+[[420.6417   0.     298.7653]
+ [  0.     424.9456 251.5512]
+ [  0.       0.       1.    ]]
+Distorsi kiri : [ 0.017   0.0894 -0.0025 -0.0146 -0.096 ]
+K kanan:
+[[446.1334   0.     292.9005]
+ [  0.     449.3859 228.3919]
+ [  0.       0.       1.    ]]
+Distorsi kanan: [ 0.0415 -0.0883 -0.0118 -0.0153  0.2461]
+
+R:
+[[ 0.9989  0.0432 -0.0189]
+ [-0.0422  0.9977  0.0528]
+ [ 0.0211 -0.0519  0.9984]]
+T (mm): [-98.0198   3.0212  38.64  ]
